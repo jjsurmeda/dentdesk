@@ -2,7 +2,7 @@
 
 ## Purpose and boundaries
 
-DentDesk is a motor-insurance claims assessment prototype. The MVP produces a decision-ready recommendation for an adjuster; it does not approve claims, deny them, reduce payments, or send customer communications. The human-in-the-loop boundary is a code requirement, not a prompt instruction. [Product requirements](PRD.md) and the [original design](agent-design.md) are the source of product intent.
+DentDesk is a motor-insurance claims assessment prototype. The MVP produces a decision-ready recommendation for an adjuster; it does not approve claims, deny them, reduce payments, or send customer communications. The human-in-the-loop boundary is a code requirement, not a prompt instruction. [Product requirements](docs/prd/PRD.md) and the [original design](docs/agent-design.md) are the source of product intent.
 
 ## Repository layout
 
@@ -59,4 +59,4 @@ Coverage, repair pricing and fraud rules have deterministic parts. Damage uses v
 
 ## Verification
 
-Run `dotnet test DentDesk.slnx` and `npm --prefix apps/workbench run build` from the repository root. The scaffold's xUnit tests cover deterministic arithmetic and rule behavior; the planned 100-claim golden set and model evaluation gates are not yet implemented. See [PRD.md](PRD.md) for the hard gates and rollout scope.
+Run `dotnet test DentDesk.slnx` and `npm --prefix apps/workbench run build` from the repository root. The scaffold's xUnit tests cover deterministic arithmetic and rule behavior; the planned 100-claim golden set and model evaluation gates are not yet implemented. See [PRD.md](docs/prd/PRD.md) for the hard gates and rollout scope.

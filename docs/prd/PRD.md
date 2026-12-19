@@ -4,7 +4,7 @@
 
 DentDesk turns a complete synthetic motor-insurance claim file into a decision-ready recommendation for a human adjuster. The MVP is concurrent assessment, not intake or repair tracking. The product targets straightforward claims ready for decision within hours of the last document arriving, rather than days.
 
-The [original design](agent-design.md) remains the detailed product reference. [ARCHITECTURE.md](ARCHITECTURE.md) describes the implementation and technical boundaries.
+The [original design](../agent-design.md) remains the detailed product reference. [ARCHITECTURE.md](../../ARCHITECTURE.md) describes the implementation and technical boundaries.
 
 ## Users and jobs
 

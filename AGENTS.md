@@ -1,12 +1,14 @@
 # DentDesk agent guidance
 
-DentDesk turns synthetic motor-insurance claim files into decision-ready recommendations for human adjusters. The MVP is concurrent assessment, not intake or repair tracking. Read [docs/agent-design.md](docs/agent-design.md) before changing workflow behavior, guardrails, data use, or release scope; it defines the product and the MVP hard gates. See [docs/PRD.md](docs/PRD.md) for product scope and [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for implementation boundaries.
+DentDesk turns synthetic motor-insurance claim files into decision-ready recommendations for human adjusters. The MVP is concurrent assessment, not intake or repair tracking. Read [docs/agent-design.md](docs/agent-design.md) before changing workflow behavior, guardrails, data use, or release scope; it defines the product and the MVP hard gates. See [docs/prd/PRD.md](docs/prd/PRD.md) for product scope, [ARCHITECTURE.md](ARCHITECTURE.md) for implementation boundaries, and the [constitution](.specify/memory/constitution.md) for non-negotiable principles.
 
 ## Repository map
 
 - `services/claims/src/`: .NET 10 ASP.NET Core API project, assessment contracts, assessors, and deterministic settlement logic.
 - `services/claims/tests/`: xUnit tests owned by the claims service.
+- `services/claims/evals/`: planned model evaluation guidance; no harness or golden set is implemented yet.
 - `apps/workbench/src/`: React and TypeScript workbench source, built with Vite; it is not part of the .NET solution.
+- `specs/`: feature specs, plans and task checklists; see [specs/README.md](specs/README.md) when implementing a feature.
 - `infra/`: deployment definitions and environment configuration when added; keep infrastructure separate from application source.
 - `docs/`: design and project documentation. Keep product decisions in the design document; keep working instructions here.
 

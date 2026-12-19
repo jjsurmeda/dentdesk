@@ -1,6 +1,6 @@
 # DentDesk
 
-DentDesk is a motor-insurance claims assessment prototype. The MVP is a human-in-the-loop decision file for adjusters, not an automated approval or payment system. See the [product requirements](docs/PRD.md), [architecture](docs/ARCHITECTURE.md), and [original design document](docs/agent-design.md) for requirements and future releases.
+DentDesk is a motor-insurance claims assessment prototype. The MVP is a human-in-the-loop decision file for adjusters, not an automated approval or payment system. See the [product requirements](docs/prd/PRD.md), [architecture](ARCHITECTURE.md), and [original design document](docs/agent-design.md) for requirements and future releases.
 
 ## Repository layout
 
@@ -32,7 +32,7 @@ npm --prefix apps/workbench run build
 
 The API runs at `http://localhost:5000`; Vite prints the workbench URL (normally `http://localhost:5173`). Vite proxies API requests to the backend. The scaffold currently uses synthetic data and deterministic rule-based assessors; it is not connected to a model, database, or deployed Azure services.
 
-See [AGENTS.md](AGENTS.md) for contributor and coding-agent guidance and [infra/README.md](infra/README.md) for infrastructure plans.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution and review guidance, [AGENTS.md](AGENTS.md) for coding-agent guidance, [specs/README.md](specs/README.md) for feature specifications, and [infra/README.md](infra/README.md) for infrastructure plans.
 
 ## Secret scanning
 
