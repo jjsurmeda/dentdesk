@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/services/claims/">
+    <Project Path="services/claims/src/DentDesk.Api.csproj" />
+    <Project Path="services/claims/tests/DentDesk.Tests/DentDesk.Tests.csproj" />
+  </Folder>
+</Solution>

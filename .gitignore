@@ -1,0 +1,13 @@
+bin/
+obj/
+node_modules/
+dist/
+coverage/
+TestResults/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+*.user
+.DS_Store
+.remember/
